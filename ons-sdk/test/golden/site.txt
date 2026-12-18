@@ -1,0 +1,5 @@
+name         sub.bob.one
+state        site
+record from  bob.one
+url          https://bob.example/home/p
+registered   true

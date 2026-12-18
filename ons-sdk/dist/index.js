@@ -1,0 +1,1 @@
+export { t as DEFAULT_RECORD_KEYS, i as DEFAULT_RPC_URL, u as MAINNET, n as OnsClient, f as OnsError, a as createRpcTransport, s as exactName, d as localChainFromFile, c as namehash, l as normalizeName, r as toOnsError, o as validateUrlRecord } from "./client-sFG_vvNt.js";

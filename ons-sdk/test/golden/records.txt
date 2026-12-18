@@ -1,0 +1,5 @@
+name         bob.one
+url          https://bob.example/home
+description  Bob
+missing      -
+url usable   true

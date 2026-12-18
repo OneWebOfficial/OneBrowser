@@ -1,0 +1,6 @@
+name          bob.one
+applies       true
+registration  bob.one
+expires       #
+expired       false
+in grace      false

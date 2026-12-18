@@ -1,0 +1,1 @@
+{"ok":true,"command":"expiry","result":{"name":"bob.one","applies":true,"registration":"bob.one","expires":0,"expiresAt":"T","expired":false,"inGrace":false,"graceEndsAt":0,"block":0,"timestamp":0}}

@@ -1,0 +1,5 @@
+name      bob.one
+address   0x90F79bf6EB2c4f870365E785982E1f101E93b906
+expired   false
+in grace  false
+block     #

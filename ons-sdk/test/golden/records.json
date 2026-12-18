@@ -1,0 +1,1 @@
+{"ok":true,"command":"records","result":{"name":"bob.one","resolver":"0xa513E6E4b8f2a923D98304ec87F64353C4D5C853","records":{"url":"https://bob.example/home","description":"Bob","missing":""},"url":{"value":"https://bob.example/home","valid":true,"href":"https://bob.example/home"}}}

@@ -1,0 +1,46 @@
+{
+  "name": "@onsworks/ons",
+  "version": "0.1.0",
+  "description": "Read-only One Name Service (ONS) command line and library: resolve names, read records, reverse lookups, mailbox state. No keys, no transactions.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/types/sdk/ons/src/index.d.ts",
+  "bin": {
+    "ons": "./bin/ons.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/types/sdk/ons/src/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/check-clean.mjs && vite build && tsc -p tsconfig.build.json && node ../omail/scripts/fix-dts.mjs dist/types",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "pack": "npm run build && npm pack",
+    "test:chain": "node scripts/test-chain.mjs"
+  },
+  "dependencies": {
+    "@adraffy/ens-normalize": "1.11.1",
+    "viem": "2.57.19"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "4.1.12"
+  }
+}
